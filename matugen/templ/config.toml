@@ -1,0 +1,55 @@
+# ~/.config/matugen/config.toml
+
+[config]
+reload_gtk_theme = true
+set_wallpaper    = false
+
+# ── Hyprland ──────────────────────────────────────────────────────
+[templates.hyprland]
+input_path  = '~/.config/matugen/templates/hyprland.conf'
+output_path = '~/.config/matugen/colors-hyprland.conf'
+post_hook   = 'hyprctl reload'
+
+# ── Waybar: genera matugen-colors.css (importado por theme.css) ───
+[templates.waybar]
+input_path  = '~/.config/matugen/templates/waybar-theme.css'
+output_path = '~/.config/waybar/matugen-colors.css'
+post_hook   = 'pkill -SIGUSR2 waybar'
+
+# ── Kitty ─────────────────────────────────────────────────────────
+[templates.kitty]
+input_path  = '~/.config/matugen/templates/kitty.conf'
+output_path = '~/.config/kitty/themes/matugen.conf'
+post_hook   = 'pkill -SIGUSR1 kitty'
+
+# ── GTK 3 ─────────────────────────────────────────────────────────
+[templates.gtk3]
+input_path  = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-3.0/gtk.css'
+post_hook   = 'cp ~/.config/gtk-3.0/gtk.css ~/.config/gtk-4.0/gtk.css'
+
+# ── Qt (qt5ct + qt6ct usan el mismo color scheme) ─────────────────
+[templates.qt5ct]
+input_path  = '~/.config/matugen/templates/qt-colors.conf'
+output_path = '~/.config/qt5ct/colors/matugen.conf'
+
+[templates.qt6ct]
+input_path  = '~/.config/matugen/templates/qt-colors.conf'
+output_path = '~/.config/qt6ct/colors/matugen.conf'
+
+# ── Wofi ──────────────────────────────────────────────────────────
+[templates.wofi]
+input_path  = '~/.config/matugen/templates/wofi.css'
+output_path = '~/.config/wofi/colors.css'
+
+# ── Mako ──────────────────────────────────────────────────────────
+# post_hook comentado — instalá mako o quitá este template si no lo usás
+[templates.mako]
+input_path  = '~/.config/matugen/templates/mako.ini'
+output_path = '~/.config/mako/colors.ini'
+# post_hook = 'makoctl reload'
+
+# ── Neovim ────────────────────────────────────────────────────────
+[templates.nvim]
+input_path  = '~/.config/matugen/templates/nvim.lua'
+output_path = '~/.config/nvim/lua/matugen-colors.lua'

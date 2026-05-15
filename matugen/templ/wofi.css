@@ -1,0 +1,13 @@
+/* Generado por matugen — no editar manualmente  */
+/* En style.css de wofi agrega:  @import "colors.css"; */
+
+:root {
+    --primary:          {{colors.primary.default.hex}};
+    --on-primary:       {{colors.on_primary.default.hex}};
+    --surface:          {{colors.surface.default.hex}};
+    --surface-variant:  {{colors.surface_variant.default.hex}};
+    --on-surface:       {{colors.on_surface.default.hex}};
+    --background:       {{colors.background.default.hex}};
+    --on-background:    {{colors.on_background.default.hex}};
+    --outline:          {{colors.outline.default.hex}};
+}

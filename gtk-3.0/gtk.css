@@ -1,0 +1,66 @@
+/*
+ * GTK Colors — generado por matugen
+ * Importado por gtk-dark.css al inicio
+ * Las variables sobreescriben las del tema base
+ */
+
+/* ── Colores principales ─────────────────────────────────────── */
+@define-color theme_fg_color               #e1e2e8;
+@define-color theme_text_color             #e1e2e8;
+@define-color theme_bg_color               #111418;
+@define-color theme_base_color             #111418;
+@define-color theme_selected_bg_color      #a1cafd;
+@define-color theme_selected_fg_color      #003259;
+
+/* ── Insensitive (desactivado) ───────────────────────────────── */
+@define-color insensitive_bg_color         #111418;
+@define-color insensitive_fg_color         #c3c6cf;
+@define-color insensitive_base_color       #43474e;
+
+/* ── Backdrop (ventana sin foco) ─────────────────────────────── */
+@define-color theme_unfocused_fg_color          #c3c6cf;
+@define-color theme_unfocused_text_color        #c3c6cf;
+@define-color theme_unfocused_bg_color          #111418;
+@define-color theme_unfocused_base_color        #111418;
+@define-color theme_unfocused_selected_bg_color #bbc7db;
+@define-color theme_unfocused_selected_fg_color #253140;
+@define-color unfocused_insensitive_color       #8d9199;
+
+/* ── Bordes ──────────────────────────────────────────────────── */
+@define-color borders                      #8d9199;
+@define-color unfocused_borders            #43474e;
+
+/* ── Estados ─────────────────────────────────────────────────── */
+@define-color warning_color                #d7bee4;
+@define-color error_color                  #ffb4ab;
+@define-color success_color                #bbc7db;
+
+/* ── Window Manager ──────────────────────────────────────────── */
+@define-color wm_title                     #e1e2e8;
+@define-color wm_unfocused_title           #c3c6cf;
+@define-color wm_highlight                 #a1cafd;
+@define-color wm_bg                        #111418;
+@define-color wm_unfocused_bg              #111418;
+@define-color wm_button_close_icon         #690005;
+
+/* ── Variables libadwaita (GTK4) ─────────────────────────────── */
+@define-color accent_color                 #a1cafd;
+@define-color accent_bg_color              #a1cafd;
+@define-color accent_fg_color              #003259;
+@define-color window_bg_color              #111418;
+@define-color window_fg_color              #e1e2e8;
+@define-color view_bg_color                #111418;
+@define-color view_fg_color                #e1e2e8;
+@define-color headerbar_bg_color           #111418;
+@define-color headerbar_fg_color           #e1e2e8;
+@define-color card_bg_color                #43474e;
+@define-color card_fg_color                #c3c6cf;
+@define-color popover_bg_color             #111418;
+@define-color popover_fg_color             #e1e2e8;
+@define-color sidebar_bg_color             #111418;
+@define-color sidebar_fg_color             #e1e2e8;
+@define-color sidebar_border_color         #8d9199;
+@define-color sidebar_backdrop_color       #111418;
+@define-color destructive_color            #ffb4ab;
+@define-color destructive_bg_color         #93000a;
+@define-color destructive_fg_color         #690005;
