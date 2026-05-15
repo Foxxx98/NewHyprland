@@ -1,0 +1,21 @@
+/* Generado por matugen — no editar manualmente        */
+/* Agrega al inicio de style.css:  @import "colors.css"; */
+
+:root {
+    --primary:             #dfb8f6;
+    --on-primary:          #412356;
+    --primary-container:   #593a6e;
+    --on-primary-cont:     #f3daff;
+    --secondary:           #d2c1d9;
+    --secondary-container: #4f4256;
+    --tertiary:            #f4b7b9;
+    --tertiary-container:  #663b3d;
+    --surface:             #161217;
+    --surface-variant:     #4b454d;
+    --on-surface:          #e9e0e8;
+    --on-surface-variant:  #cdc3ce;
+    --background:          #161217;
+    --on-background:       #e9e0e8;
+    --outline:             #978e98;
+    --error:               #ffb4ab;
+}

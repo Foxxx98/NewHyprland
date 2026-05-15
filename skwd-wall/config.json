@@ -1,0 +1,197 @@
+{
+  "compositor": "hyprland",
+  "monitor": "DP-1",
+  "general": {
+    "locale": "",
+    "closeOnSelection": false,
+    "reopenAtLastSelection": false,
+    "wallpaperPerMonitor": true,
+    "randomIncludeWE": false,
+    "randomIncludeFavourites": false,
+    "notifyOnWallpaperChange": false
+  },
+  "paths": {
+    "wallpaper": "/ThousanD/XternD/Projects/hyprland/AWallpaper/",
+    "videoWallpaper": "",
+    "cache": "",
+    "templates": "",
+    "scripts": "",
+    "steam": "~/.local/share/Steam",
+    "steamWorkshop": "/home/daxur/.local/share/Steam/steamapps/workshop/content/431960",
+    "steamWeAssets": "~/.steam/steam/steamapps/common/wallpaper_engine/assets"
+  },
+  "features": {
+    "matugen": true,
+    "ollama": false,
+    "steam": true,
+    "wallhaven": true
+  },
+  "colorSource": "magick",
+  "ollama": {
+    "url": "http://localhost:11434",
+    "model": "gemma3:4b",
+    "consolidateEnabled": true
+  },
+  "steam": {
+    "apiKey": "",
+    "username": ""
+  },
+  "wallhaven": {
+    "apiKey": ""
+  },
+  "matugen": {
+    "schemeType": "scheme-fidelity",
+    "mode": "dark"
+  },
+  "integrations": [
+    {
+      "name": "hyprland",
+      "template": "hyprland-colors.conf",
+      "output": "~/.config/hypr/extra/hyprland-colors.conf",
+      "reload": "hyprctl reload"
+    },
+    {
+      "name": "hyprlock",
+      "template": "hyprlock-colors.conf",
+      "output": "~/.config/hypr/extra/hyprlock-colors.conf"
+    },
+    {
+      "name": "kitty",
+      "template": "kitty-colors.conf",
+      "output": "~/.config/kitty/themes/matugen.conf",
+      "reload": "kitty +kitten themes --reload-in=all matugen"
+    },
+    {
+      "name": "alacritty",
+      "template": "alacritty.toml",
+      "output": "~/.config/alacritty/colors.toml"
+    },
+    {
+      "name": "fastfetch",
+      "template": "fastfetch-colors.jsonc",
+      "output": "~/.config/fastfetch/config.jsonc"
+    },
+    {
+      "name": "waybar",
+      "template": "waybar-theme.css",
+      "output": "~/.config/waybar/matugen-colors.css",
+      "reload": "pkill -SIGUSR2 waybar"
+    },
+    {
+      "name": "rofi",
+      "template": "rofi-colors.rasi",
+      "output": "~/.config/rofi/colors/matugen.rasi"
+    },
+    {
+      "name": "btop",
+      "template": "btop.theme",
+      "output": "~/.config/btop/themes/matugen.theme",
+      "reload": "pkill -USR2 btop || true"
+    },
+    {
+      "name": "cava",
+      "template": "cava-colors.ini",
+      "output": "~/.config/cava/themes/cava-colors.ini",
+      "reload": "pkill -USR1 cava || true"
+    },
+    {
+      "name": "nvim",
+      "template": "nvim.lua",
+      "output": "~/.config/nvim/lua/matugen-colors.lua"
+    },
+    {
+      "name": "starship",
+      "template": "starship-colors.toml",
+      "output": "~/.config/starship.toml"
+    },
+    {
+      "name": "gtk3",
+      "template": "gtk-colors.css",
+      "output": "~/.config/gtk-3.0/gtk.css"
+    },
+    {
+      "name": "gtk4",
+      "template": "gtk-colors.css",
+      "output": "~/.config/gtk-4.0/gtk.css"
+    },
+    {
+      "name": "qt5ct",
+      "template": "qtct-colors.conf",
+      "output": "~/.config/qt5ct/colors/matugen.conf"
+    },
+    {
+      "name": "qt6ct",
+      "template": "qtct-colors.conf",
+      "output": "~/.config/qt6ct/colors/matugen.conf"
+    },
+    {
+      "name": "vesktop",
+      "template": "midnight-discord.css",
+      "output": "~/.config/Vencord/themes/midnight-discord.css"
+    },
+    {
+      "name": "wlogout",
+      "template": "colors.css",
+      "output": "~/.config/wlogout/colors.css"
+    },
+    {
+      "name": "skwd-wall",
+      "template": "quickshell-colors.json",
+      "output": "colors.json"
+    }
+  ],
+  "components": {
+    "wallpaperSelector": {
+      "displayMode": "wall",
+      "sliceSpacing": -30,
+      "hexScrollStep": 1,
+      "customPresets": {
+        "C3_wall": {
+          "gridColumns": 6,
+          "gridRows": 3,
+          "gridThumbWidth": 300,
+          "gridThumbHeight": 169
+        },
+        "C2_wall": {
+          "gridColumns": 6,
+          "gridRows": 3,
+          "gridThumbWidth": 300,
+          "gridThumbHeight": 169
+        }
+      },
+      "steamRows": 5,
+      "gridColumns": 6,
+      "gridRows": 3,
+      "gridThumbWidth": 300,
+      "gridThumbHeight": 169
+    }
+  },
+  "wallpaperMute": true,
+  "pickOnlyMode": false,
+  "externalWallpaperCommand": "",
+  "postProcessing": [],
+  "performance": {
+    "imageOptimizePreset": "balanced",
+    "imageOptimizeResolution": "1080p",
+    "videoConvertPreset": "balanced",
+    "videoConvertResolution": "2k",
+    "autoOptimizeImages": false,
+    "autoConvertVideos": false,
+    "imageTrashDays": 7,
+    "videoTrashDays": 7,
+    "autoDeleteImageTrash": false,
+    "autoDeleteVideoTrash": false
+  },
+  "restoreOnStartup": false,
+  "paper": {
+    "engine": "awww",
+    "awww": {
+      "filter": "Lanczos3"
+    }
+  },
+  "defaultMatugenConfig": "/home/daxur/.config/matugen/config.toml",
+  "externalMatugenCommand": "matugen image %path% --config /home/daxur/.config/matugen/config.toml",
+  "display": {
+    "fillMode": "stretch"
+  }
+}

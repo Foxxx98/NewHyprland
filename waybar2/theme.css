@@ -1,0 +1,48 @@
+/* ╔══════════════════════════════════════════════════════════════════╗
+   ║  ~/.config/waybar/theme.css                                     ║
+   ║  Colores base generados por matugen (matugen-colors.css)        ║
+   ║  Editá solo los aliases y valores fijos abajo                   ║
+   ╚══════════════════════════════════════════════════════════════════╝ */
+
+/* Generado por matugen al correr we-matugen.sh — no editar */
+@import "matugen-colors.css";
+
+/* ── Colores fijos ─────────────────────────────────────────────── */
+@define-color red    #f38ba8;
+@define-color yellow #f9e2af;
+@define-color green  #a6e3a1;
+
+/* ── Aliases semánticos desde la paleta matugen ────────────────── */
+@define-color accent         @color3;
+@define-color second-accent  @color1;
+@define-color main-bg        @background;
+@define-color main-fg        @foreground;
+@define-color main-br        @foreground;
+@define-color hover-bg       @color4;
+@define-color hover-fg       @color15;
+@define-color outline        shade(@background, 0.5);
+
+/* ── Gradiente de profundidad para módulos (igual que antes) ───── */
+@define-color pill-1  mix(@accent, #000000, 0.2);   /* más claro  */
+@define-color pill-2  mix(@accent, #000000, 0.4);
+@define-color pill-3  mix(@accent, #000000, 0.6);
+@define-color pill-4  mix(@accent, #000000, 0.75);  /* más oscuro */
+
+/* aliases con nombres originales para compatibilidad */
+@define-color memory      @pill-1;
+@define-color temperature @pill-1;
+@define-color pulseaudio  @pill-2;
+@define-color gpu         @pill-3;
+@define-color cpu         @pill-4;
+@define-color time        @pill-4;
+@define-color date        @pill-3;
+@define-color lock        @pill-3;
+@define-color tray        shade(@background, 0.7);
+@define-color backlight   shade(@background, 0.85);
+@define-color system      @pill-1;
+@define-color workspaces  mix(@accent, #6A33C0, 0.65);
+
+/* ── Estados ───────────────────────────────────────────────────── */
+@define-color warning  @yellow;
+@define-color critical @red;
+@define-color charging @green;
